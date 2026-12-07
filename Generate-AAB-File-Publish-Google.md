@@ -1,7 +1,8 @@
 
 ### Remember
 ```
-Do not update your existing Key Store if you just need to update information. The existing Key Store is needed when updating existing Application in Google Play.
+Do not update your existing Key Store if you just need to update information (API, SDK, Details).
+The existing Key Store is needed when updating existing Application in Google Play.
 ```
 ### Generate Google Play Key Store
 Check location of your SDK
