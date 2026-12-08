@@ -50,6 +50,10 @@ Rename Icons in MyProject/android/app/src/main/AndroidManifest.xml
 android:icon="@mipmap/ic_launcher"
 android:roundIcon="@mipmap/ic_launcher"
 ```
+### Emulator Consuming Large Storage (GB)
+```
+Android Studio -> Projects -> More Action -> Virtual Device Manager -> Wipe Data
+```
 ### Responsive
 React Native Platform
 ```javascript
